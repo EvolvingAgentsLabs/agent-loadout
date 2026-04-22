@@ -1,0 +1,60 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agent-loadout"
+version = "0.0.1"
+description = "Engine that curates optimal (sub-agents + skills + KB slice) configurations for a given plan, learned from execution history."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "TBD" }
+authors = [
+    { name = "Matías Molinas", email = "matias.molinas@gmail.com" },
+    { name = "Ismael Faro" },
+]
+keywords = [
+    "agents",
+    "memory",
+    "configuration",
+    "orchestration",
+    "claude",
+    "anthropic",
+]
+classifiers = [
+    "Development Status :: 1 - Planning",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+]
+
+dependencies = [
+    "anthropic>=0.39.0",
+    "pydantic>=2.8.0",
+    "pyyaml>=6.0.1",
+    "fastapi>=0.115.0",
+    "uvicorn>=0.30.0",
+    "httpx>=0.27.0",
+    "faiss-cpu>=1.8.0",
+    "numpy>=1.26.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0",
+    "ruff>=0.6.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/EvolvingAgentsLabs/agent-loadout"
+Repository = "https://github.com/EvolvingAgentsLabs/agent-loadout"
+"Evolving Memory" = "https://github.com/EvolvingAgentsLabs/evolving-memory"
+SkillOS = "https://github.com/EvolvingAgentsLabs/skillos"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agent_loadout"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
