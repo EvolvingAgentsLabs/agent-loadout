@@ -1,3 +1,14 @@
+> [!IMPORTANT]
+> **Archived 2026-07-24.** This was a design specification with no source code, and both
+> halves of its thesis were already implemented — capture→consolidate→retrieve in
+> [evolving-memory](https://github.com/EvolvingAgentsLabs/evolving-memory), scoring and
+> evolution gating in skillos's systemcontrol plugin.
+>
+> The metric design survived as
+> [`evolving-memory/docs/EVAL_SPEC.md`](https://github.com/EvolvingAgentsLabs/evolving-memory/blob/main/docs/EVAL_SPEC.md).
+
+---
+
 # agent-loadout
 
 **Status:** Design specification / pre-implementation. v0.1 in progress.
